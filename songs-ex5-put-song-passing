@@ -1,0 +1,8 @@
+HTTP/1.1 201 CREATED
+Server: Werkzeug/2.1.2 Python/3.9.18
+Date: Sun, 05 Jul 2026 17:52:53 GMT
+Content-Type: application/json
+Content-Length: 97
+Connection: close
+
+{"_id":{"$oid":"6a4a9314b7e2a943f1000001"},"id":1,"lyrics":"yay hey yay yay","title":"yay song"}
